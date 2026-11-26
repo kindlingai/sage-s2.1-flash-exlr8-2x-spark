@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **This repository is archived.** This recipe now lives in [kindlingai/recipes](https://github.com/kindlingai/recipes), the Kindling recipes
+> monorepo, at [`sage-s2.1-flash/dgx-spark/2x/exlr8-gr8`](https://github.com/kindlingai/recipes/tree/main/sage-s2.1-flash/dgx-spark/2x/exlr8-gr8), with this repo's full history. Use
+> that folder for the current recipe, and open issues and pull requests in kindlingai/recipes.
+>
+> If that folder has since moved or been retired, the [recipe index](https://github.com/kindlingai/recipes#recipes)
+> lists every current recipe. The rest of this README is the recipe as it was when this repo was archived.
+
 # KindlingAI: Sage-S2.1-Flash EXLR8 on two DGX Sparks
 
 If you are an agent booting this for someone, read [AGENTS.md](AGENTS.md) first, then the Quickstart.
